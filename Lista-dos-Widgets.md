@@ -11,3 +11,6 @@
 6) Icon - É um widget que permite inserir um ícone. Em nosso protótipo, usamos para deixar ícones clicáveis que te direcionam para cada seção do aplicativo.
 
 7) Card - Widget usado para inserir informação e apresentá-la de forma estilizada. Em nosso protótipo, usamos para inserir imagens que instiguem o usuário a clicar.
+
+8) TextField - Widget que permite que o usuário escreva nele. Em nosso protótipo, usamos para a parte da pesquisa.
+
